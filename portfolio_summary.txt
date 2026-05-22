@@ -1,0 +1,8 @@
+===== PORTFOLIO SUMMARY =====
+
+VISA | Shares: 5 | Investment: $1375
+MASTERCARD | Shares: 4 | Investment: $1840
+TOYOTA | Shares: 3 | Investment: $720
+
+================================
+Total Investment: $3935
